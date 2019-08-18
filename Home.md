@@ -20,4 +20,6 @@ ignore(?):
 `ERROR: Note: some frames are missing due to last-call optimization.`
 `ERROR: Re-run your program in debug mode (:- debug.) to get more detail.`
 
+place :- rdet(predicate/arity) declarations before code that invokes the predicate. The call to the declared predicate will be wrapped in the catch. rdet()'ing the calling predicate does not have the effect.
+
 enjoy!
